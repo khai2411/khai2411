@@ -19,14 +19,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khai2411&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1f2335" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khai2411&layout=compact&theme=tokyonight&hide_border=true&bg_color=1f2335" width="48%" />
-</p>
-
----
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=khai2411&theme=tokyonight&hide_border=true&background=1f2335" width="100%" />
